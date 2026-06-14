@@ -1,0 +1,11 @@
+Akurasi: 75.56%
+
+              precision    recall  f1-score   support
+
+      normal       0.70      0.62      0.65        60
+       retak       0.72      1.00      0.84        60
+      lubang       0.89      0.65      0.75        60
+
+    accuracy                           0.76       180
+   macro avg       0.77      0.76      0.75       180
+weighted avg       0.77      0.76      0.75       180
